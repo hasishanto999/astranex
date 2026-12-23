@@ -1,0 +1,71 @@
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseRadius = "10px"
+buttonRadius = "10px"
+paddingTop = "1rem"
+paddingBottom = "2rem"
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 700
+linkUnderline = false
+showSidebarBorder = false
+
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+linkColor = "#1D4ED8"
+borderColor = "#CBD5E1"
+codeBackgroundColor = "#F1F5F9"
+codeTextColor = "#0F172A"
+greenColor = "#0D9488"
+blueColor = "#1D4ED8"
+violetColor = "#6D28D9"
+orangeColor = "#D97706"
+redColor = "#DC2626"
+chartCategoricalColors = ["#1D4ED8", "#0D9488", "#6D28D9", "#EA580C", "#0284C7", "#DC2626", "#475569"]
+dataframeBorderColor = "#CBD5E1"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+dataframeHeaderTextColor = "#0F172A"
+
+[theme.light.sidebar]
+backgroundColor = "#03060E"
+secondaryBackgroundColor = "#0E1729"
+codeBackgroundColor = "#0E1729"
+codeTextColor = "#E2E8F0"
+textColor = "#F1F5F9"
+borderColor = "#1E2D45"
+primaryColor = "#0284C7"
+linkColor = "#38BDF8"
+
+[theme.dark]
+primaryColor = "#38BDF8"
+backgroundColor = "#060B16"
+secondaryBackgroundColor = "#0F1A2E"
+textColor = "#E2E8F0"
+linkColor = "#38BDF8"
+borderColor = "#1E293B"
+codeBackgroundColor = "#0F1A2E"
+codeTextColor = "#E2E8F0"
+greenColor = "#14B8A6"
+blueColor = "#38BDF8"
+violetColor = "#8B5CF6"
+orangeColor = "#F59E0B"
+redColor = "#F87171"
+chartCategoricalColors = ["#38BDF8", "#14B8A6", "#A78BFA", "#FB923C", "#60A5FA", "#F87171", "#94A3B8"]
+dataframeBorderColor = "#1E293B"
+dataframeHeaderBackgroundColor = "#0F1A2E"
+dataframeHeaderTextColor = "#E2E8F0"
+
+[theme.dark.sidebar]
+backgroundColor = "#03060E"
+secondaryBackgroundColor = "#0E1729"
+codeBackgroundColor = "#0E1729"
+codeTextColor = "#E2E8F0"
+textColor = "#F1F5F9"
+borderColor = "#1E2D45"
+primaryColor = "#0284C7"
+linkColor = "#38BDF8"

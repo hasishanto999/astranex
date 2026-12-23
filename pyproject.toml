@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orbitlink"
+version = "0.1.0"
+description = "Low-cost planning tool for LEO satellite pass prediction and link-budget analysis."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.1",
+    "requests>=2.31",
+    "sgp4>=2.23",
+    "skyfield>=1.48",
+    "itur>=0.4.0",
+]
+
+[project.optional-dependencies]
+dashboard = [
+    "streamlit>=1.36",
+    "plotly>=5.22",
+    "reportlab>=4.2",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

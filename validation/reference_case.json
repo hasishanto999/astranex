@@ -1,0 +1,33 @@
+{
+  "case_name": "AstraNex Table VIII Cross-Check (Dhaka, 24h, Clear-Sky)",
+  "tle_file": "reference_case.tle",
+  "station": {
+    "name": "Dhaka",
+    "latitude_deg": 23.81,
+    "longitude_deg": 90.41,
+    "altitude_m": 10.0
+  },
+  "window": {
+    "start_utc": "2026-12-22T00:00:00Z",
+    "duration_hours": 24.0,
+    "min_elevation_deg": 10.0,
+    "sample_step_s": 10.0
+  },
+  "rf": {
+    "frequency_hz": 2000000000.0,
+    "tx_power_dbm": 30.0,
+    "tx_gain_dbi": 10.0,
+    "rx_gain_dbi": 20.0,
+    "bandwidth_hz": 1000000.0,
+    "noise_figure_db": 3.0,
+    "required_snr_db": 10.0,
+    "other_loss_db": 3.0,
+    "atm_loss_db": 0.0
+  },
+  "targets": {
+    "max_link_budget_error_db": 0.1,
+    "max_pass_time_error_s": 5.0,
+    "max_elevation_error_deg": 0.2,
+    "max_runtime_s": 10.0
+  }
+}

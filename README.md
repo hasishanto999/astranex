@@ -6,6 +6,12 @@
 
 **LEO Satellite Pass & Link Intelligence** — a low-cost planning tool for pass prediction, link-budget analysis, ITU-R atmospheric attenuation, automatic dish sizing, and live-weather margin checks.
 
+<p align="center">
+  <a href="https://astranex-5amk3tgmyxr5xbahjgd93q.streamlit.app/"><strong>🚀 Open Live Demo</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/hasishanto999/astranex"><strong>GitHub Repo</strong></a>
+</p>
+
 > *(Note: The internal Python package remains named `orbitlink` for backward compatibility. The product name was upgraded from the working title "OrbitLink" to **AstraNex** to avoid conflict with an existing ground-operations company noted in the proposal.)*
 
 ## Layout
